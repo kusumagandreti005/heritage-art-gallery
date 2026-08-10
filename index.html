@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Heritage Art Gallery</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Georgia;background:#f4ead8;color:#342218}
+nav{background:#241711;color:#e8c477;padding:22px 7%;display:flex;justify-content:space-between}
+nav a{color:#f5e5c2;text-decoration:none;margin-left:25px}
+.hero{padding:90px 8%;color:white;background:linear-gradient(90deg,#241711dd,#24171155),url('https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?auto=format&fit=crop&w=1600&q=80') center/cover}
+h1{font-size:55px;max-width:600px}.hero p{font-size:19px;max-width:600px;line-height:1.6}
+.btn,.buy{background:#b8893c;color:white;border:0;padding:13px 25px;text-decoration:none;cursor:pointer}
+section{padding:60px 7%}h2{text-align:center;font-size:38px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:25px}
+.card{background:#fffaf0;box-shadow:0 8px 20px #765a3a44}
+.pic{height:300px;background-size:cover;background-position:center}
+.p1{background-image:url('https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=700&q=80')}
+.p2{background-image:url('https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?auto=format&fit=crop&w=700&q=80')}
+.p3{background-image:url('https://images.unsplash.com/photo-1577083288073-40892c0860a4?auto=format&fit=crop&w=700&q=80')}
+.p4{background-image:url('https://images.unsplash.com/photo-1549490349-8643362247b5?auto=format&fit=crop&w=700&q=80')}
+.info{padding:18px}.price{color:#9b6d21;font-weight:bold;font-size:20px}
+.stats{background:#291b14;color:white;display:flex;justify-content:space-around;text-align:center;padding:40px}
+.stats h2{color:#d8ad61}footer{background:#18100c;color:#cbb99d;text-align:center;padding:25px}
+@media(max-width:800px){.grid{grid-template-columns:1fr 1fr}h1{font-size:40px}}
+</style>
+</head>
+
+<body>
+
+<nav>
+<b>HERITAGE</b>
+<div>
+<a href="#">Home</a>
+<a href="#gallery">Gallery</a>
+<a href="#about">About</a>
+</div>
+</nav>
+
+<div class="hero">
+<h1>Discover the Beauty of Indian Art</h1>
+<p>Explore timeless paintings inspired by India's rich classical artistic heritage.</p>
+<a class="btn" href="#gallery">Explore Collection</a>
+</div>
+
+<section id="gallery">
+<h2>Featured Paintings</h2>
+
+<div class="grid">
+
+<div class="card">
+<div class="pic p1"></div>
+<div class="info"><h3>Royal Garden</h3><p>By Meera Sharma</p><span class="price">₹12,500</span></div>
+</div>
+
+<div class="card">
+<div class="pic p2"></div>
+<div class="info"><h3>Golden Evening</h3><p>By Arjun Kumar</p><span class="price">₹18,000</span></div>
+</div>
+
+<div class="card">
+<div class="pic p3"></div>
+<div class="info"><h3>Classical Beauty</h3><p>By Ananya Rao</p><span class="price">₹25,500</span></div>
+</div>
+
+<div class="card">
+<div class="pic p4"></div>
+<div class="info"><h3>Mountain Heritage</h3><p>By Rahul Verma</p><span class="price">₹22,000</span></div>
+</div>
+
+</div>
+</section>
+
+<div class="stats">
+<div><h2>250+</h2>Paintings</div>
+<div><h2>80+</h2>Artists</div>
+<div><h2>1,200+</h2>Visitors</div>
+</div>
+
+<section id="about">
+<h2>Preserving Indian Art</h2>
+<p style="text-align:center;max-width:750px;margin:auto;line-height:1.8">
+Heritage Art Gallery celebrates Indian classical art through portraits,
+landscapes and traditional compositions.
+</p>
+</section>
+
+<footer>© 2026 Heritage Art Gallery</footer>
+
+</body>
+</html>
